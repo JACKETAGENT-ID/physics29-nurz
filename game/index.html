@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bridgewright — build bridges, test them with a truck</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<div id="wrap">
+  <header id="topbar">
+    <h1>🌉 Bridgewright</h1>
+    <div id="hud">
+      <span id="hud-level" class="pill">1/3 — Green Valley</span>
+      <span id="hud-budget" class="pill">Budget $420 / $420</span>
+      <span id="hud-mode" class="pill">BUILD</span>
+      <span id="hud-stress" class="pill">Stress 0%</span>
+      <span id="hud-crossings" class="pill">Crossings ★ 0</span>
+    </div>
+  </header>
+  <div id="toolbar"></div>
+  <div id="stage">
+    <canvas id="game" width="1280" height="800"></canvas>
+    <div id="banner" class="hidden">
+      <div id="banner-title"></div>
+      <div id="banner-detail"></div>
+      <button id="banner-next">Next Level (Enter)</button>
+    </div>
+  </div>
+  <footer id="statusbar">
+    <span id="hud-status">Drag to place a beam — snap to joints, mind the budget.</span>
+    <span id="help">Keys: 1–4 materials · E eraser · B boulder · T test · R replay · W wind · P pause · Enter next</span>
+  </footer>
+</div>
+<script type="module" src="./main.js"></script>
+</body>
+</html>
